@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/verify-otp"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"sweeneyrayelewa@gmail.com\",\r
+
+    \    \"otp\": \"829286\"\r
+
+    }"
+examples: .resources/successfulverifyotp.resources/examples
+order: 10000

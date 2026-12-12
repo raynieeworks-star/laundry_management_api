@@ -1,0 +1,71 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/facilities"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Ice Vault Test Facility\",\r
+
+      \    \"region\": \"Rivers\",\r
+
+      \    \"address\": \"Elelenwo, Port Harcourt, Rivers State\",\r
+
+      \    \"capacityKg\": 1000,\r
+
+      \    \"priceperKgperDay\": 500,\r
+
+      \    \"acceptedProduce\": [\r
+
+      \        \"Tomatoes\",\r
+
+      \        \"Pepper\",\r
+
+      \        \"Maize\"\r
+
+      \    ]\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "513"
+    ETag: W/"201-vcp6AnY/ghXYjRDiTI4qYW8pu+Y"
+    Date: Tue, 08 Dec 2026 10:00:53 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Facility created successfully.",
+        "data": {
+          "operator": "6b17c310dba0a54e0cd67add",
+          "name": "Ice Vault Test Facility",
+          "region": "Rivers",
+          "address": "Elelenwo, Port Harcourt, Rivers State",
+          "capacityKg": 1000,
+          "priceperKgperDay": 500,
+          "acceptedProduce": [
+            "Tomatoes",
+            "Pepper",
+            "Maize"
+          ],
+          "photos": [],
+          "isAvailable": true,
+          "verificationStatus": "pending",
+          "ratingAggregate": 0,
+          "ratingCount": 0,
+          "_id": "6b17d555fa7c152f81dc0fe6",
+          "createdAt": "2026-12-08T10:00:53.698Z",
+          "updatedAt": "2026-12-08T10:00:53.698Z",
+          "__v": 0
+        }
+      }
+order: 1000

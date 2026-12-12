@@ -1,0 +1,56 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/register"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \  \"name\": \"Test Operator\",\r
+
+      \  \"email\": \"raynieeworks+operator@gmail.com\",\r
+
+      \  \"phone\": \"08098765432\",\r
+
+      \  \"password\": \"Testpassword123\",\r
+
+      \  \"role\": \"operator\",\r
+
+      \  \"region\": \"Rivers\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "393"
+    ETag: W/"189-rSNMLnKHIEDhht5njYPV5m1KPIg"
+    Date: Tue, 08 Dec 2026 08:42:58 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Registration successful. Verify your OTP.",
+        "data": {
+          "user": {
+            "name": "Test Operator",
+            "email": "raynieeworks+operator@gmail.com",
+            "phone": "08098765432",
+            "role": "operator",
+            "region": "Rivers",
+            "isVerified": false,
+            "_id": "6b17c310dba0a54e0cd67add",
+            "createdAt": "2026-12-08T08:42:56.655Z",
+            "updatedAt": "2026-12-08T08:42:56.655Z",
+            "__v": 0
+          },
+          "message": "OTP sent to your email address."
+        }
+      }
+order: 1000

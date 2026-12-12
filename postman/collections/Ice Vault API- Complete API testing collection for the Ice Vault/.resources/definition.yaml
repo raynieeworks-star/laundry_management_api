@@ -1,0 +1,16 @@
+$kind: collection
+name: "Ice Vault API: Complete API testing collection for the Ice Vault cold room management system."
+description: ""
+variables:
+  - key: json_web_token_0055
+    secret: true
+  - key: json_web_token_193x
+    secret: true
+  - key: json_web_token_05ld
+    secret: true
+  - key: json_web_token_062t
+    secret: true
+auth:
+  - id: 843015eb-db70-4ddc-ad67-9ba1a83473cd
+    type: bearer
+    name: Bearer Token

@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Test Operator\",\r
+
+    \  \"email\": \"raynieeworks+operator@gmail.com\",\r
+
+    \  \"phone\": \"08098765432\",\r
+
+    \  \"password\": \"Testpassword123\",\r
+
+    \  \"role\": \"operator\",\r
+
+    \  \"region\": \"Rivers\"\r
+
+    }"
+examples: .resources/operator reg.resources/examples
+order: 18000

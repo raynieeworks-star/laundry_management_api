@@ -1,0 +1,65 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/bookings/my-bookings"
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "967"
+    ETag: W/"3c7-cEoxt+UvxX/QLZFJvlAndBo5mjs"
+    Date: Tue, 08 Dec 2026 18:33:10 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "count": 1,
+        "data": [
+          {
+            "_id": "6b184cc513cf174736908e28",
+            "reference": "IV-9e7afa53-3316-4e2e-9feb-d46c65ad5bbf",
+            "farmer": "6b17ac917056b8886d7ae184",
+            "facility": {
+              "_id": "6b17d555fa7c152f81dc0fe6",
+              "operator": "6b17c310dba0a54e0cd67add",
+              "name": "Ice Vault Updated Facility",
+              "region": "Rivers",
+              "address": "Elelenwo, Port Harcourt, Rivers State",
+              "capacityKg": 1000,
+              "priceperKgperDay": 500,
+              "acceptedProduce": [
+                "Tomatoes",
+                "Pepper",
+                "Maize"
+              ],
+              "photos": [],
+              "isAvailable": true,
+              "verificationStatus": "pending",
+              "ratingAggregate": 0,
+              "ratingCount": 0,
+              "createdAt": "2026-12-08T10:00:53.698Z",
+              "updatedAt": "2026-12-08T10:31:04.684Z",
+              "__v": 0
+            },
+            "productType": "Tomatoes",
+            "quantityKg": 100,
+            "startDate": "2026-12-15T00:00:00.000Z",
+            "endDate": "2026-12-20T00:00:00.000Z",
+            "totalAmount": 250000,
+            "outstandingFees": 250000,
+            "lifecycleStatus": "pending_payment",
+            "bookingStatus": "pending_payment",
+            "paymentStatus": "pending",
+            "createdAt": "2026-12-08T18:30:29.383Z",
+            "updatedAt": "2026-12-08T18:30:29.383Z",
+            "__v": 0
+          }
+        ]
+      }
+order: 1000

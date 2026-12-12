@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Test Attendant\",\r
+
+    \    \"email\": \"sweeneyrayelewa+attendant@gmail.com\",\r
+
+    \    \"phone\": \"09012345678\",\r
+
+    \    \"password\": \"TESTINGagain\",\r
+
+    \    \"role\": \"attendant\",\r
+
+    \    \"region\": \"Rivers\"\r
+
+    }"
+order: 1000

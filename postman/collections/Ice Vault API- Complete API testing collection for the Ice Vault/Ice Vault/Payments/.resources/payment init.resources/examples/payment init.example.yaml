@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/payments/initiate"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"bookingId\": \"6b1858df54c14e99327c7343\",\r
+
+      \    \"method\": \"bank_transfer\",\r
+
+      \    \"amount\": 10000,\r
+
+      \    \"transactionReference\": \"BANK-REF-001\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "401"
+    ETag: W/"191-2U42JDCvzJqlvdvAn9FUhGsIqEk"
+    Date: Tue, 08 Dec 2026 23:52:03 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Payment record created successfully.",
+        "payment": {
+          "booking": "6b1858df54c14e99327c7343",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "amount": 10000,
+          "method": "bank_transfer",
+          "status": "pending",
+          "transactionReference": "BANK-REF-001",
+          "paidAt": null,
+          "failureReason": null,
+          "_id": "6b189823baac630897a43d83",
+          "createdAt": "2026-12-08T23:52:03.334Z",
+          "updatedAt": "2026-12-08T23:52:03.334Z",
+          "__v": 0
+        }
+      }
+order: 1000

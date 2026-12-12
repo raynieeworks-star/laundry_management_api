@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/api/bookings/:id/cancel"
+method: PATCH
+pathVariables:
+  id: 6b184cc513cf174736908e28
+examples: .resources/cancelbooking.resources/examples
+order: 5000

@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"Test Farmer\",\r
+
+    \    \"email\":\"sweeneyrayelewa@gmail.com\",\r
+
+    \    \"phone\":\"08012345678\",\r
+
+    \    \"password\":\"TestPassword123\",\r
+
+    \    \"role\":\"farmer\",\r
+
+    \    \"region\":\"Rivers\"\r
+
+    }"
+examples: .resources/Register User.resources/examples
+order: 1000

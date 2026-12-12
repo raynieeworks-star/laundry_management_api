@@ -1,0 +1,47 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/verify-otp"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"sweeneyrayelewa@gmail.com\",\r
+
+      \    \"otp\": \"829286\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "327"
+    ETag: W/"147-O38q/IkMHLbegg60Ho+6YOryOcY"
+    Date: Tue, 08 Dec 2026 06:33:45 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Account verified successfully.",
+        "data": {
+          "user": {
+            "_id": "6b1752b034c9a2161bf5552b",
+            "name": "Test Farmer",
+            "email": "sweeneyrayelewa@gmail.com",
+            "phone": "08012345678",
+            "role": "farmer",
+            "region": "Rivers",
+            "isVerified": true,
+            "createdAt": "2026-12-08T00:43:28.565Z",
+            "updatedAt": "2026-12-08T06:33:45.797Z",
+            "__v": 0
+          }
+        }
+      }
+order: 1000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/login"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"identifier\": \"raynieeworks+operator@gmail.com\",\r
+
+    \    \"password\": \"Testpassword123\"\r
+
+    }"
+examples: .resources/operator login.resources/examples
+order: 8000

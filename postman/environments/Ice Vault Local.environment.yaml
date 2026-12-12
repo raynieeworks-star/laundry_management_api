@@ -1,0 +1,21 @@
+name: Ice Vault Local
+values:
+  - key: baseUrl
+    value: ''
+  - key: token1
+    secret: true
+  - key: token3
+    secret: true
+  - key: token2
+    secret: true
+  - key: token4
+    secret: true
+  - key: token6
+    description: farmer
+    secret: true
+  - key: token
+    description: operator
+    secret: true
+  - key: token5
+    description: attendant
+    secret: true

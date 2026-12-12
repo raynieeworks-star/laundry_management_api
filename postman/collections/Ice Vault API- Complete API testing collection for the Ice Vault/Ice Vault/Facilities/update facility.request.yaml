@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/api/facilities/6b17d555fa7c152f81dc0fe6"
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Ice Vault Updated Facility\"\r
+
+    }"
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/update facility.resources/examples
+order: 8000

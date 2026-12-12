@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/login"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"identifier\": \"raynieeworks@gmail.com\",\r
+
+    \    \"password\": \"testingAGAIN\"\r
+
+    }"
+auth:
+  type: inherit
+  credentials:
+    id: 843015eb-db70-4ddc-ad67-9ba1a83473cd
+order: 2000

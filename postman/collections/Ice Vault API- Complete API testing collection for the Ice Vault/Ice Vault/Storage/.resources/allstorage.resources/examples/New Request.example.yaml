@@ -1,0 +1,86 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/storage"
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "1448"
+    ETag: W/"5a8-Xhz3suvjXIa8tSTGf7QEVlwLEgg"
+    Date: Tue, 08 Dec 2026 22:00:14 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "count": 1,
+        "data": [
+          {
+            "checkin": {
+              "at": "2026-12-08T21:57:10.672Z",
+              "by": "6b1867c2a8fe37e711e7b1d0",
+              "agreedQuantityKg": 100,
+              "discrepancyKg": 0,
+              "discrepancyNote": "Produced received and quantity recorded."
+            },
+            "extensionRequest": {
+              "status": "pending"
+            },
+            "_id": "6b187d368967f0fb24d91f37",
+            "booking": {
+              "_id": "6b1858df54c14e99327c7343",
+              "reference": "IV-d6a7de1e-4d31-4672-a11b-2c8469bc70ad",
+              "farmer": "6b17ac917056b8886d7ae184",
+              "facility": "6b17d555fa7c152f81dc0fe6",
+              "productType": "Tomatoes",
+              "quantityKg": 100,
+              "startDate": "2026-12-15T00:00:00.000Z",
+              "endDate": "2026-12-20T00:00:00.000Z",
+              "approvalStatus": "confirmed",
+              "totalAmount": 250000,
+              "outstandingFees": 250000,
+              "lifecycleStatus": "checked_in",
+              "bookingStatus": "checked_in",
+              "paymentStatus": "pending",
+              "createdAt": "2026-12-08T19:22:07.019Z",
+              "updatedAt": "2026-12-08T21:57:10.968Z",
+              "__v": 0
+            },
+            "facility": {
+              "_id": "6b17d555fa7c152f81dc0fe6",
+              "operator": "6b17c310dba0a54e0cd67add",
+              "name": "Ice Vault Updated Facility",
+              "region": "Rivers",
+              "address": "Elelenwo, Port Harcourt, Rivers State",
+              "capacityKg": 1000,
+              "priceperKgperDay": 500,
+              "acceptedProduce": [
+                "Tomatoes",
+                "Pepper",
+                "Maize"
+              ],
+              "photos": [],
+              "isAvailable": true,
+              "verificationStatus": "pending",
+              "ratingAggregate": 0,
+              "ratingCount": 0,
+              "createdAt": "2026-12-08T10:00:53.698Z",
+              "updatedAt": "2026-12-08T10:31:04.684Z",
+              "__v": 0
+            },
+            "farmer": "6b17ac917056b8886d7ae184",
+            "quantityKg": 100,
+            "status": "checked_in",
+            "createdAt": "2026-12-08T21:57:10.683Z",
+            "updatedAt": "2026-12-08T21:57:10.683Z",
+            "__v": 0
+          }
+        ]
+      }
+order: 1000

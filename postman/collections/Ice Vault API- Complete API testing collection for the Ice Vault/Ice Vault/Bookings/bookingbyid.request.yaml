@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/api/bookings/:id"
+method: GET
+pathVariables:
+  id: 6b184cc513cf174736908e28
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/bookingbyid.resources/examples
+order: 4000

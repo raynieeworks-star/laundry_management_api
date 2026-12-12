@@ -1,0 +1,57 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/payments/my-payments"
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "883"
+    ETag: W/"373-z2Y56c/zzPKx7RUjXWSMx4R87Ps"
+    Date: Wed, 09 Dec 2026 00:19:54 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "payments": [
+          {
+            "_id": "6b189823baac630897a43d83",
+            "booking": {
+              "_id": "6b1858df54c14e99327c7343",
+              "reference": "IV-d6a7de1e-4d31-4672-a11b-2c8469bc70ad",
+              "farmer": "6b17ac917056b8886d7ae184",
+              "facility": "6b17d555fa7c152f81dc0fe6",
+              "productType": "Tomatoes",
+              "quantityKg": 100,
+              "startDate": "2026-12-15T00:00:00.000Z",
+              "endDate": "2026-12-20T00:00:00.000Z",
+              "approvalStatus": "confirmed",
+              "totalAmount": 250000,
+              "outstandingFees": 240000,
+              "lifecycleStatus": "checked_out",
+              "bookingStatus": "checked_out",
+              "paymentStatus": "pending",
+              "createdAt": "2026-12-08T19:22:07.019Z",
+              "updatedAt": "2026-12-09T00:03:38.009Z",
+              "__v": 0
+            },
+            "farmer": "6b17ac917056b8886d7ae184",
+            "amount": 10000,
+            "method": "bank_transfer",
+            "status": "successful",
+            "transactionReference": "BANK-REF-001",
+            "paidAt": "2026-12-09T00:03:38.008Z",
+            "failureReason": null,
+            "createdAt": "2026-12-08T23:52:03.334Z",
+            "updatedAt": "2026-12-09T00:03:38.305Z",
+            "__v": 0
+          }
+        ]
+      }
+order: 1000

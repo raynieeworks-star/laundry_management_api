@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/login"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"identifier\": \"raynieeworks+operator@gmail.com\",\r
+
+      \    \"password\": \"Testpassword123\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "530"
+    ETag: W/"212-I5IyCGqXvrr0pNfvVtkwU3Rja5g"
+    Date: Tue, 08 Dec 2026 19:36:38 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Login successful.",
+        "data": {
+          "user": {
+            "_id": "6b17c310dba0a54e0cd67add",
+            "name": "Test Operator",
+            "email": "raynieeworks+operator@gmail.com",
+            "phone": "08098765432",
+            "role": "operator",
+            "region": "Rivers",
+            "isVerified": true,
+            "createdAt": "2026-12-08T08:42:56.655Z",
+            "updatedAt": "2026-12-08T08:57:02.920Z",
+            "__v": 0
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTdjMzEwZGJhMGE1NGUwY2Q2N2FkZCIsInJvbGUiOiJvcGVyYXRvciIsImlhdCI6MTc5Njc1ODU5OCwiZXhwIjoxNzk3MzYzMzk4fQ._rgRg2iSeGqb0n8zcFxK4cRH8iV2j4oF9exMPuIzWe0"
+        }
+      }
+order: 1000

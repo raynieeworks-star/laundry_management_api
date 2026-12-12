@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/api/bookings"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"facility\": \"6b17d555fa7c152f81dc0fe6\",\r
+
+    \    \"produce\": \"Tomatoes\",\r
+
+    \    \"quantity\": 100,\r
+
+    \    \"startDate\": \"2026-12-15T00:00:00.000Z\",\r
+
+    \    \"endDate\": \"2026-12-20T00:00:00.000Z\"\r
+
+    }"
+order: 6000

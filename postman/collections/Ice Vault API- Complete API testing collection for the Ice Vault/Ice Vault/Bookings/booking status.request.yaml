@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/api/bookings/:id/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+pathVariables:
+  id: |
+    6b1900f7ef9227933dccfd3d
+body:
+  type: json
+  content: "{\r
+
+    \    \"status\": \"confirmed\"\r
+
+    }"
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/booking status.resources/examples
+order: 7000

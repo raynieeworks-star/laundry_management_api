@@ -1,0 +1,58 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/register"
+  method: POST
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\":\"Test Farmer\",\r
+
+      \    \"email\":\"sweeneyrayelewa@gmail.com\",\r
+
+      \    \"phone\":\"08012345678\",\r
+
+      \    \"password\":\"TestPassword123\",\r
+
+      \    \"role\":\"farmer\",\r
+
+      \    \"region\":\"Rivers\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "383"
+    ETag: W/"17f-lyl52k+E6gUfV2NveGSbQGUefuM"
+    Date: Tue, 08 Dec 2026 00:43:30 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Registration successful. Verify your OTP.",
+        "data": {
+          "user": {
+            "name": "Test Farmer",
+            "email": "sweeneyrayelewa@gmail.com",
+            "phone": "08012345678",
+            "role": "farmer",
+            "region": "Rivers",
+            "isVerified": false,
+            "_id": "6b1752b034c9a2161bf5552b",
+            "createdAt": "2026-12-08T00:43:28.565Z",
+            "updatedAt": "2026-12-08T00:43:28.565Z",
+            "__v": 0
+          },
+          "message": "OTP sent to your email address."
+        }
+      }
+order: 1000

@@ -1,0 +1,28 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/facilities"
+  method: POST
+  body:
+    type: json
+    content: ""
+response:
+  statusCode: 403
+  statusText: Forbidden
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "98"
+    ETag: W/"62-FuCud+8BqMvBqBgKkmBe5SmyV78"
+    Date: Tue, 08 Dec 2026 08:36:01 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": false,
+        "message": "You do not have permission to perform this action",
+        "code": "FORBIDDEN"
+      }
+order: 1000

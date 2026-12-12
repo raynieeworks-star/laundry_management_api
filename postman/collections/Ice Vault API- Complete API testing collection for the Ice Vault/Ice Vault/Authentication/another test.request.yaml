@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Another Test\",\r
+
+    \    \"email\":\"sweeneyrayelewa+farm@gmail.com\",\r
+
+    \    \"phone\": \"08198765432\",\r
+
+    \    \"password\": \"anothertest\",\r
+
+    \    \"role\": \"farmer\",\r
+
+    \    \"region\": \"Lagos\"\r
+
+    }"
+order: 22000

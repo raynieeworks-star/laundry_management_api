@@ -1,0 +1,76 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/bookings/:id/status"
+  method: PATCH
+  headers:
+    Content-Type: application/json
+  pathVariables:
+    id: |
+      6b1858df54c14e99327c7343
+  body:
+    type: json
+    content: "{\r
+
+      \    \"status\": \"confirmed\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "1028"
+    ETag: W/"404-dXcGX9/PTGVWjVn99Joea9gg2Ck"
+    Date: Tue, 08 Dec 2026 20:00:09 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Booking confirmed successfully.",
+        "data": {
+          "_id": "6b1858df54c14e99327c7343",
+          "reference": "IV-d6a7de1e-4d31-4672-a11b-2c8469bc70ad",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "facility": {
+            "_id": "6b17d555fa7c152f81dc0fe6",
+            "operator": "6b17c310dba0a54e0cd67add",
+            "name": "Ice Vault Updated Facility",
+            "region": "Rivers",
+            "address": "Elelenwo, Port Harcourt, Rivers State",
+            "capacityKg": 1000,
+            "priceperKgperDay": 500,
+            "acceptedProduce": [
+              "Tomatoes",
+              "Pepper",
+              "Maize"
+            ],
+            "photos": [],
+            "isAvailable": true,
+            "verificationStatus": "pending",
+            "ratingAggregate": 0,
+            "ratingCount": 0,
+            "createdAt": "2026-12-08T10:00:53.698Z",
+            "updatedAt": "2026-12-08T10:31:04.684Z",
+            "__v": 0
+          },
+          "productType": "Tomatoes",
+          "quantityKg": 100,
+          "startDate": "2026-12-15T00:00:00.000Z",
+          "endDate": "2026-12-20T00:00:00.000Z",
+          "approvalStatus": "confirmed",
+          "totalAmount": 250000,
+          "outstandingFees": 250000,
+          "lifecycleStatus": "pending_payment",
+          "bookingStatus": "pending_payment",
+          "paymentStatus": "pending",
+          "createdAt": "2026-12-08T19:22:07.019Z",
+          "updatedAt": "2026-12-08T20:00:08.626Z",
+          "__v": 0
+        }
+      }
+order: 1000

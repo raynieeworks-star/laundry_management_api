@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/api/payments/initiate"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"bookingId\": \"6b1900f7ef9227933dccfd3d\",\r
+
+    \    \"method\": \"bank_transfer\",\r
+
+    \    \"amount\": 10000,\r
+
+    \    \"transactionReference\": \"BANK-REF-002\"\r
+
+    }"
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/payment init.resources/examples
+order: 1000

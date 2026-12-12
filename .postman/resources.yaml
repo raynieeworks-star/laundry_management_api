@@ -1,0 +1,18 @@
+# Use this workspace to collaborate
+workspace:
+  id: b272a510-3b6b-4880-8774-c7435066136f
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/Ice Vault API- Complete API testing collection for the Ice Vault: 6b19c0bc5c75d7b485ddf2f9
+  environments:
+    ../postman/environments/Ice Vault Local.environment.yaml: 59412114-f5040e8b-abe1-441a-95bc-a1db959b5458
+  globals:
+    ../postman/globals/workspace.globals.yaml: bdd28a18-e75e-4589-89b0-7d4d4c1d8966
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
