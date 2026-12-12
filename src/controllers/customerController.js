@@ -34,14 +34,21 @@ export const createCustomer = asyncHandler(async (req, res) => {
   if (typeof phone !== "string" || !phone.trim()) {
     throw ApiError.badRequest("Customer phone number is required");
   }
-
-  const customer = await Customer.create({
+ 
+  let customer;
+  try{
+   customer = await Customer.create({
     fullName: fullName.trim(),
     email: email.trim().toLowerCase(),
     phone: phone.trim(),
     ...(typeof address === "string" ? { address: address.trim() } : {}),
   });
-
+  } catch (error) {
+    if (errorr?.code === 11000) {
+        throw ApiError.conflict("A customer with this email already exists");
+    }
+    throw error;
+  }
   return res.status(201).json({ success: true, data: { customer } });
 });
 
@@ -113,11 +120,20 @@ export const updateCustomer = asyncHandler(async (req, res) => {
     throw ApiError.badRequest("At least one valid customer field is required");
   }
 
-  const customer = await Customer.findOneAndUpdate(
+  let customer;
+  
+  try {
+   customer = await Customer.findOneAndUpdate(
     { _id: req.params.id, isActive: true },
     { $set: updates },
     { new: true, runValidators: true }
   );
+} catch (error) {
+    if (error?.code === 11000) {
+        throw ApiError.conflict("A customer with this email already exists");
+    }
+    throw error;
+}
   if (!customer) {
     throw ApiError.notFound("Customer was not found");
   }

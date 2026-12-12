@@ -2,6 +2,12 @@ import express from "express";
 import morgan from "morgan";
 
 // Import routes here when they are ready
+import assistantRoutes from "./src/routes/assisstantRoutes.js";
+import authRoutes from "./src/routes/authRoutes.js";
+import customerRoutes from "./src/routes/customerRoutes.js";
+import orderRoutes from "./src/routes/orderRoutes.js";
+import paymentRoutes from "./src/routes/paymentRoutes.js";
+import serviceRoutes from "./src/routes/serviceRoutes.js";
 
 const app = express();
 
@@ -19,6 +25,13 @@ app.get("/", (req, res) => {
 });
 
 // API routes will be registered here
+app.use("/api/assisstant", assistantRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/customers", customerRoutes);
+app.use("/api/orders", orderRoutes);
+app.use("/api/payments", paymentRoutes);
+app.use("/api/services", serviceRoutes);
+
 
 // Handle unknown routes
 app.use((req, res) => {

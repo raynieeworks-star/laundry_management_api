@@ -11,12 +11,11 @@ const getAdminResponse = (admin) => ({
   name: admin.name,
   email: admin.email,
 });
-
 const requireAdmin = (req) => {
-  if (!req.user || req.user.role !== "admin") {
-    throw ApiError.forbidden("Admin access is required");
-  }
-};
+    if (!req.user || req.user.role !== "admin")
+{ 
+    throw ApiError.forbidden("Administrator access is required")
+} };
 
 export const createAdmin = asyncHandler(async (req, res) => {
   requireAdmin(req);

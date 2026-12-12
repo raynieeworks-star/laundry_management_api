@@ -51,10 +51,18 @@ export const protect = async (req, res, next) => {
             throw ApiError.unauthorized('Your account is inactive', 'ACCOUNT_INACTIVE');
         }
 
-        req.user = user ?? {
-            id: String(userId),
-            role: payload.role ?? 'admin'
-        };
+        req.user = user
+         ? {
+            id: String(user._id),
+            _id: user._id,
+            name: user.name,
+            email: user.email,
+            role: 'admin',
+        }
+       : {
+           id: String(userId),
+           role: payload.role ?? 'admin'
+       };
         req.auth = payload;
 
         next();

@@ -97,7 +97,8 @@ export const sendWelcomeEmail = async (customer) => {
   });
 };
 
-export const sendOrderConfirmation = async (customer, order) => {
+export const sendOrderConfirmation = async (customer, order, careTips = []) => {
+
   if (!customer?.email) {
     throw new TypeError("Customer email is required");
   }
@@ -105,6 +106,18 @@ export const sendOrderConfirmation = async (customer, order) => {
   if (!order) {
     throw new TypeError("Order is required");
   }
+
+    const careTipsContent = Array.isArray(careTips) && careTips.length 
+      ? `
+      <h3>Clothing Care Tips</h3>
+      ${careTips.map((item) => `
+        <div style="margin-bottom: 16px">
+         <h4>Item ${item.itemNumber}: ${escapeHtml(item.clothingType)}</h4>
+         <p><strong>Material:</strong> ${escapeHtml(item.material)}</p>
+         <p>${escapeHtml(item.tips).replace(/\n/g,"<br>")}</p>
+         </div> `).join("")}
+        `
+        : "<p>Personalised clothing-care tips are currently unavailable.</p>";
 
   return sendEmail({
     to: {
@@ -116,7 +129,8 @@ export const sendOrderConfirmation = async (customer, order) => {
       "Order confirmed",
       `<p>Hello ${escapeHtml(customer.fullName || "Customer")},</p>
        <p>Your order <strong>${escapeHtml(order._id || "")}</strong> has been received.</p>
-       <p>Total amount: <strong>${escapeHtml(order.totalAmount ?? 0)}</strong></p>`
+       <p>Total amount: <strong>${escapeHtml(order.totalAmount ?? 0)}</strong></p>
+       ${careTipsContent}`
     ),
   });
 };

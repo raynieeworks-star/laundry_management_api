@@ -67,7 +67,10 @@ export const getServices = asyncHandler(async (_req, res) => {
 export const getServiceById = asyncHandler(async (req, res) => {
   validateId(req.params.id);
 
-  const service = await Service.findById(req.params.id);
+  const service = await Service.findOne({
+    _id: req.params.id,
+    isAvailable: true,
+});
   if (!service) {
     throw ApiError.notFound("Service was not found");
   }
