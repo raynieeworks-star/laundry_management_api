@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/api/storage"
+method: GET
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/allstorage.resources/examples
+order: 2000

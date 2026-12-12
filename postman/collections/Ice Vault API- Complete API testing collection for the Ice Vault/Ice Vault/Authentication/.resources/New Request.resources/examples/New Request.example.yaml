@@ -1,0 +1,34 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/resend-otp"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"sweeneyrayelewa@gmail.com\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "143"
+    ETag: W/"8f-1udg8xMdWyke94ws9bhG2xCDQ+0"
+    Date: Tue, 08 Dec 2026 01:44:49 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "A new OTP has been sent to your email address.",
+        "data": {
+          "message": "A new OTP has been sent to your email address."
+        }
+      }
+order: 1000

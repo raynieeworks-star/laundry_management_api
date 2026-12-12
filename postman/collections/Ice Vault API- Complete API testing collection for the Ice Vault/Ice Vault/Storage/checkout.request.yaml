@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/api/storage/:id/checkout"
+method: POST
+pathVariables:
+  id: 6b1904aaef9227933dccfd3e
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/checkout.resources/examples
+order: 4000

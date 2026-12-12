@@ -1,0 +1,14 @@
+$kind: http-request
+name: New Request
+url: "{{baseUrl}}/api/auth/login"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"identifier\": \"raynieeworks@gmail.com\",\r
+
+    \    \"password\": \"testingAGAIN\"\r
+
+    }"
+order: 17000

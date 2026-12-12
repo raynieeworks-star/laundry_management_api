@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/storage/:id/confirm-checkout"
+  method: PATCH
+  pathVariables:
+    id: 6b187d368967f0fb24d91f37
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "635"
+    ETag: W/"27b-Ds8A4hrLHDC59vfG5GwWRUEjntM"
+    Date: Tue, 08 Dec 2026 22:48:27 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Checkout confirmed successfully.",
+        "data": {
+          "checkin": {
+            "at": "2026-12-08T21:57:10.672Z",
+            "by": "6b1867c2a8fe37e711e7b1d0",
+            "agreedQuantityKg": 100,
+            "discrepancyKg": 0,
+            "discrepancyNote": "Produced received and quantity recorded."
+          },
+          "checkout": {
+            "at": "2026-12-08T22:48:26.359Z",
+            "by": "6b1867c2a8fe37e711e7b1d0"
+          },
+          "extensionRequest": {
+            "status": "pending"
+          },
+          "_id": "6b187d368967f0fb24d91f37",
+          "booking": "6b1858df54c14e99327c7343",
+          "facility": "6b17d555fa7c152f81dc0fe6",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "quantityKg": 100,
+          "status": "checked_out",
+          "createdAt": "2026-12-08T21:57:10.683Z",
+          "updatedAt": "2026-12-08T22:48:26.361Z",
+          "__v": 0
+        }
+      }
+order: 1000

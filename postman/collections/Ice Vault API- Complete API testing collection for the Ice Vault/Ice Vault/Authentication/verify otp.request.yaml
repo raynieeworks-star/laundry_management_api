@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/verify-otp"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"sweeneyrayelewa@gmail.com\",\r
+
+    \    \"otp\": \"891305\"\r
+
+    }"
+order: 2000

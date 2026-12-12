@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/api/facilities/6b17d555fa7c152f81dc0fe6/availability"
+method: GET
+body:
+  type: json
+  content: ""
+examples: .resources/getfacilitybyidavailabolity.resources/examples
+order: 6000

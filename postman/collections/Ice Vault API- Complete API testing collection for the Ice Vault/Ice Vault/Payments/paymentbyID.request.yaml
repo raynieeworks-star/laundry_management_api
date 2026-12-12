@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/api/payments/:id"
+method: GET
+pathVariables:
+  id: 6b190b5fef9227933dccfd40
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/paymentbyID.resources/examples
+order: 3000

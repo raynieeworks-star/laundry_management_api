@@ -1,0 +1,59 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/bookings"
+  method: POST
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"facility\": \"6b17d555fa7c152f81dc0fe6\",\r
+
+      \    \"produce\": \"Tomatoes\",\r
+
+      \    \"quantity\": 100,\r
+
+      \    \"startDate\": \"2026-12-15T00:00:00.000Z\",\r
+
+      \    \"endDate\": \"2026-12-20T00:00:00.000Z\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "574"
+    ETag: W/"23e-TKohBj2i9OMxq94uUEMOBljJYKo"
+    Date: Tue, 08 Dec 2026 18:30:29 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Booking created successfully.",
+        "data": {
+          "reference": "IV-9e7afa53-3316-4e2e-9feb-d46c65ad5bbf",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "facility": "6b17d555fa7c152f81dc0fe6",
+          "productType": "Tomatoes",
+          "quantityKg": 100,
+          "startDate": "2026-12-15T00:00:00.000Z",
+          "endDate": "2026-12-20T00:00:00.000Z",
+          "totalAmount": 250000,
+          "outstandingFees": 250000,
+          "lifecycleStatus": "pending_payment",
+          "bookingStatus": "pending_payment",
+          "paymentStatus": "pending",
+          "_id": "6b184cc513cf174736908e28",
+          "createdAt": "2026-12-08T18:30:29.383Z",
+          "updatedAt": "2026-12-08T18:30:29.383Z",
+          "__v": 0
+        }
+      }
+order: 1000

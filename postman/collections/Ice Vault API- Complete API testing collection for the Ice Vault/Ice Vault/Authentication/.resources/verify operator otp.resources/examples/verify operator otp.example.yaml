@@ -1,0 +1,47 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/verify-otp"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"raynieeworks+operator@gmail.com\",\r
+
+      \    \"otp\": \"427859\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "337"
+    ETag: W/"151-288SKuj6IJkle+Y4NkygcoupRb4"
+    Date: Tue, 08 Dec 2026 08:57:03 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Account verified successfully.",
+        "data": {
+          "user": {
+            "_id": "6b17c310dba0a54e0cd67add",
+            "name": "Test Operator",
+            "email": "raynieeworks+operator@gmail.com",
+            "phone": "08098765432",
+            "role": "operator",
+            "region": "Rivers",
+            "isVerified": true,
+            "createdAt": "2026-12-08T08:42:56.655Z",
+            "updatedAt": "2026-12-08T08:57:02.920Z",
+            "__v": 0
+          }
+        }
+      }
+order: 1000

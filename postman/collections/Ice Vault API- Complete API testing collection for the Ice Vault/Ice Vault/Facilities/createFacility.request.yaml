@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/api/facilities"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Ice Vault Test Facility\",\r
+
+    \    \"region\": \"Rivers\",\r
+
+    \    \"address\": \"Elelenwo, Port Harcourt, Rivers State\",\r
+
+    \    \"capacityKg\": 1000,\r
+
+    \    \"priceperKgperDay\": 500,\r
+
+    \    \"acceptedProduce\": [\r
+
+    \        \"Tomatoes\",\r
+
+    \        \"Pepper\",\r
+
+    \        \"Maize\"\r
+
+    \    ]\r
+
+    }"
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/createFacility.resources/examples
+order: 3000

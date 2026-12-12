@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/api/storage/my-storage"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_far5}}"
+examples: .resources/mystorage.resources/examples
+order: 3000

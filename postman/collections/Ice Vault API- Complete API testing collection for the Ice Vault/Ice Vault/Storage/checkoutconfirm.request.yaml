@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/api/storage/:id/confirm-checkout"
+method: PATCH
+pathVariables:
+  id: 6b187d368967f0fb24d91f37
+auth:
+  type: inherit
+  credentials:
+    id: 733962a8-641c-42be-8855-66782514a13a
+examples: .resources/checkoutconfirm.resources/examples
+order: 7000

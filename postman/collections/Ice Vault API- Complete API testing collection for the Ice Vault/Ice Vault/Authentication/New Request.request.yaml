@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/resend-otp"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"sweeneyrayelewa@gmail.com\"\r
+
+    }"
+examples: .resources/New Request.resources/examples
+order: 3000

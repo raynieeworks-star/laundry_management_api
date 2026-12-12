@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/api/facilities/6b17d555fa7c152f81dc0fe6"
+method: GET
+body:
+  type: json
+  content: ""
+examples: .resources/getfacilitybyid.resources/examples
+order: 5000

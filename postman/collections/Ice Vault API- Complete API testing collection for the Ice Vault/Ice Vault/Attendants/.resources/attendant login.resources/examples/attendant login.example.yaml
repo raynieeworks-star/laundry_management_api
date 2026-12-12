@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/login"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"identifier\": \"sweeneyrayelewa+attendant@gmail.com\",\r
+
+      \    \"password\": \"TESTINGagain\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "537"
+    ETag: W/"219-Y4BuZfLuw5jIlKoIjISmXNWQhLo"
+    Date: Tue, 08 Dec 2026 20:31:18 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Login successful.",
+        "data": {
+          "user": {
+            "_id": "6b1867c2a8fe37e711e7b1d0",
+            "name": "Test Attendant",
+            "email": "sweeneyrayelewa+attendant@gmail.com",
+            "phone": "09012345678",
+            "role": "attendant",
+            "region": "Rivers",
+            "isVerified": true,
+            "createdAt": "2026-12-08T20:25:38.229Z",
+            "updatedAt": "2026-12-08T20:27:59.059Z",
+            "__v": 0
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTg2N2MyYThmZTM3ZTcxMWU3YjFkMCIsInJvbGUiOiJhdHRlbmRhbnQiLCJpYXQiOjE3OTY3NjE4NzgsImV4cCI6MTc5NzM2NjY3OH0.mc2WOpMgTDi_IkMsM2bCWu3gGTMfxDlsWaxNiU-bMG8"
+        }
+      }
+order: 1000

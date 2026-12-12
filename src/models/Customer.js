@@ -11,6 +11,7 @@ const customerSchema = new mongoose.Schema(
     email: {
       type: String,
       required: [true, "Customer email is required"],
+      unique: true,
       lowercase: true,
       trim: true,
     },

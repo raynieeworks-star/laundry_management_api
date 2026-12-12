@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/facilities"
+  method: GET
+  body:
+    type: json
+    content: ""
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "482"
+    ETag: W/"1e2-aJWKrTjow40JVcSuGk5yCYklGvs"
+    Date: Tue, 08 Dec 2026 10:05:00 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "count": 1,
+        "data": [
+          {
+            "_id": "6b17d555fa7c152f81dc0fe6",
+            "operator": "6b17c310dba0a54e0cd67add",
+            "name": "Ice Vault Test Facility",
+            "region": "Rivers",
+            "address": "Elelenwo, Port Harcourt, Rivers State",
+            "capacityKg": 1000,
+            "priceperKgperDay": 500,
+            "acceptedProduce": [
+              "Tomatoes",
+              "Pepper",
+              "Maize"
+            ],
+            "photos": [],
+            "isAvailable": true,
+            "verificationStatus": "pending",
+            "ratingAggregate": 0,
+            "ratingCount": 0,
+            "createdAt": "2026-12-08T10:00:53.698Z",
+            "updatedAt": "2026-12-08T10:00:53.698Z",
+            "__v": 0
+          }
+        ]
+      }
+order: 1000

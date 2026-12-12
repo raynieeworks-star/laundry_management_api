@@ -1,0 +1,56 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/storage/check-in"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"bookingId\": \"6b1858df54c14e99327c7343\",\r
+
+      \    \"receivedQuantity\": 100,\r
+
+      \    \"notes\": \"Produced received and quantity recorded.\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "557"
+    ETag: W/"22d-gHuoZzRj+csOS1M7MB99H1LITjE"
+    Date: Tue, 08 Dec 2026 21:57:11 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Produce checked in successfully.",
+        "data": {
+          "booking": "6b1858df54c14e99327c7343",
+          "facility": "6b17d555fa7c152f81dc0fe6",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "quantityKg": 100,
+          "status": "checked_in",
+          "checkin": {
+            "at": "2026-12-08T21:57:10.672Z",
+            "by": "6b1867c2a8fe37e711e7b1d0",
+            "agreedQuantityKg": 100,
+            "discrepancyKg": 0,
+            "discrepancyNote": "Produced received and quantity recorded."
+          },
+          "extensionRequest": {
+            "status": "pending"
+          },
+          "_id": "6b187d368967f0fb24d91f37",
+          "createdAt": "2026-12-08T21:57:10.683Z",
+          "updatedAt": "2026-12-08T21:57:10.683Z",
+          "__v": 0
+        }
+      }
+order: 1000

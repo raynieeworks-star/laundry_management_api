@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/api/facilities/search?region=Rivers"
+method: GET
+queryParams:
+  region: Rivers
+body:
+  type: json
+  content: ""
+examples: .resources/facility search.resources/examples
+order: 7000

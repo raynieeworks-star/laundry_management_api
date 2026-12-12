@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/auth/login"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"identifier\": \"raynieeworks@gmail.com\",\r
+
+      \    \"password\": \"testingAGAIN\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "514"
+    ETag: W/"202-4TJEw94U0js/gUwWNczWg6mn/nY"
+    Date: Tue, 08 Dec 2026 07:39:08 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Login successful.",
+        "data": {
+          "user": {
+            "_id": "6b17ac917056b8886d7ae184",
+            "name": "Second Test",
+            "email": "raynieeworks@gmail.com",
+            "phone": "07012345678",
+            "role": "farmer",
+            "region": "Rivers",
+            "isVerified": true,
+            "createdAt": "2026-12-08T07:06:57.918Z",
+            "updatedAt": "2026-12-08T07:37:25.410Z",
+            "__v": 0
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTdhYzkxNzA1NmI4ODg2ZDdhZTE4NCIsInJvbGUiOiJmYXJtZXIiLCJpYXQiOjE3OTY3MTU1NDgsImV4cCI6MTc5NzMyMDM0OH0.DEZkrNikNV4PV8AyzZBrjEIqmuWo03bTLkpcCV3XTd0"
+        }
+      }
+order: 1000

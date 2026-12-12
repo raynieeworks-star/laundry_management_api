@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/payments/:id/confirm"
+  method: POST
+  pathVariables:
+    id: 6b189823baac630897a43d83
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "472"
+    ETag: W/"1d8-Gd2bgFeAOglecZkfNl9+0+9hWNc"
+    Date: Wed, 09 Dec 2026 00:03:38 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Payment confirmed successfully.",
+        "payment": {
+          "_id": "6b189823baac630897a43d83",
+          "booking": "6b1858df54c14e99327c7343",
+          "farmer": "6b17ac917056b8886d7ae184",
+          "amount": 10000,
+          "method": "bank_transfer",
+          "status": "successful",
+          "transactionReference": "BANK-REF-001",
+          "paidAt": "2026-12-09T00:03:38.008Z",
+          "failureReason": null,
+          "createdAt": "2026-12-08T23:52:03.334Z",
+          "updatedAt": "2026-12-09T00:03:38.305Z",
+          "__v": 0
+        },
+        "outstandingFees": 240000,
+        "paymentStatus": "pending"
+      }
+order: 1000

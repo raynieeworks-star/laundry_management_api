@@ -1,0 +1,9 @@
+$kind: http-request
+name: New Request
+url: "{{baseUrl}}/api/storage"
+method: GET
+auth:
+  type: inherit
+  credentials:
+    id: 843015eb-db70-4ddc-ad67-9ba1a83473cd
+order: 6000

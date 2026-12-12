@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/api/health"
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+order: 2000
