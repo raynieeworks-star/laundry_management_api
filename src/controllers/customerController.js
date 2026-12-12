@@ -44,7 +44,7 @@ export const createCustomer = asyncHandler(async (req, res) => {
     ...(typeof address === "string" ? { address: address.trim() } : {}),
   });
   } catch (error) {
-    if (errorr?.code === 11000) {
+    if (error?.code === 11000) {
         throw ApiError.conflict("A customer with this email already exists");
     }
     throw error;
