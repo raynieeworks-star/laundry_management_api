@@ -1,8 +1,0 @@
-$kind: http-request
-url: "{{baseUrl}}/api/facilities"
-method: POST
-body:
-  type: json
-  content: ""
-examples: .resources/farmerforbidden.resources/examples
-order: 2000
